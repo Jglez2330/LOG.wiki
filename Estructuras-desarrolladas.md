@@ -1,1 +1,1 @@
-hello
+Árbol de Expansión Mínima
