@@ -1,4 +1,4 @@
-** Documentación **
+__Documentación__
 
 * [Portada](https://github.com/Jglez2330/LOG/wiki)
 
