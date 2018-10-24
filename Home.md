@@ -14,11 +14,11 @@ Isaac Ramirez
 
 ### **Estudiantes - carne:**
 
-Stephanie Alvarez Carazo - 
+Stephanie Alvarez Carazo - 2017147035
 	
 Eduardo Leahy Vasquez - 2015096664
 
-Fabricio Elizondo -
+Fabricio Elizondo Fernandez - 2016136042
 
 Joseph Gonzales Pastora -
 
