@@ -1,2 +1,9 @@
-Algoritmo genético
+PRIM
 
+KRUSKAL
+
+DIJKSTRA
+
+PATHFINDING
+
+Algoritmo genético
