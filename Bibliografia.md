@@ -1,1 +1,0 @@
-* http://www.angelfire.com/planet/invo_ago_2006/clase8_2.pdf
