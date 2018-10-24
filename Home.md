@@ -20,7 +20,7 @@ Eduardo Leahy Vasquez - 2015096664
 
 Fabricio Elizondo Fernandez - 2016136042
 
-Joseph Gonzales Pastora -
+Joseph Gonzales Pastora - 2017216987
 
 Lucia Monge Golcher - 2017147709    
 
