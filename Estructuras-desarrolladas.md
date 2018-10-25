@@ -13,7 +13,13 @@ El grafo puede ser o no dirigido, en el caso de que sea dirigido es un par orden
 
 Por otro lado un grafo mixto es aquel que se define con la capacidad de poder contener aristas dirigidas y no dirigidas. Tanto los grafos dirigidos como los no dirigidos son casos particulares de este. 
 
+![TG](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Connexe_et_pas_connexe.svg/400px-Connexe_et_pas_connexe.svg.png)
+
 ### Propiedades de los grafos
+* __Adyacencia:__ dos aristas son adyacentes si tienen un vértice en común, y dos vértices son adyacentes si una arista los une.
+* __Incidencia:__ una arista es incidente a un vértice si ésta lo une a otro.
+* __Ponderación:__ corresponde a una función que a cada arista le asocia un valor (costo, peso, longitud, etc.), para aumentar la expresividad del modelo. Esto se usa mucho para problemas de optimización, como el del vendedor viajero o del camino más corto.
+* __Etiquetado:__ distinción que se hace a los vértices y/o aristas mediante una marca que los hace unívocamente distinguibles del resto.
 
 
 # Listas enlazadas 
