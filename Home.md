@@ -16,7 +16,7 @@ Isaac Ramirez
 
 Stephanie Alvarez Carazo - 2017147035
 	
-Eduardo Leahy Vasquez - 2015096664
+Eduardo Moya Bello- 2015096664
 
 Fabricio Elizondo Fernandez - 2016136042
 
