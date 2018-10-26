@@ -32,7 +32,9 @@ o como una lista de adyacencia.
 # Listas enlazadas 
 
 Las listas enlazadas son estructuras de datos semejantes a los arreglos salvo que el acceso a un elemento no se hace mediante un indice sino mediante un puntero. La asignación de memoria es hecha durante la ejecución. En una lista los elementos son contiguos en lo que concierne al enlazado. 
+
 En cambio, mientras que en un arreglo los elementos están contiguos en la memoria, en una lista los elementos están dispersos. El enlace entre los elementos se hace mediante un puntero. En realidad, en la memoria la representación es aleatoria en función del espacio asignado.
+
 El puntero siguiente del último elemento tiene que apuntar hacia NULL (el fin de la lista).Para acceder a un elemento, la lista es recorrida comenzando por el inicio, el puntero Siguiente permite el cambio hacia el próximo elemento.
 El desplazamiento se hace en una sola dirección, del primer al último elemento.
 
