@@ -48,6 +48,29 @@ Una vez terminado al algoritmo, D estará completamente lleno.
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Dijkstra_Animation.gif/270px-Dijkstra_Animation.gif)
+
 # PATHFINDING
 
+Es el trazado del camino más corto entre dos puntos. Esta área de investigación está basado mayoritariamente en el Algoritmo de Dijkstra para la búsqueda de la ruta más corta. 
+
+Inicia en un vertice y explora sus nodos adyacentes, hasta encontrar el nodo destino, conla intension de tener la ruta mas corta. Los problemas primarios del pathfindingson, encontrar el caminno entre dos nodos y que este sea el camino mas corto, el problema mas complicado es encontrar el camino mas optimo
+
+![PF](https://www.codingame.com/servlet/fileservlet?id=7766456941361)
+
+## A*
+Es una variante del algoritmo de Dijkstra que se usa comúnmente en los juegos. A * asigna un peso a cada nodo abierto igual al peso del borde de ese nodo más la distancia aproximada entre ese nodo y el acabado. Esta distancia aproximada es encontrada por la heurística y representa una distancia mínima posible entre ese nodo y el final. Esto le permite eliminar rutas más largas una vez que se encuentra una ruta inicial. Si hay una ruta de longitud x entre el inicio y el final, y la distancia mínima entre un nodo y el final es mayor que x, no es necesario examinar ese nodo.
+
+A * utiliza esta heurística para mejorar el comportamiento en relación con el algoritmo de Dijkstra. Cuando la heurística se evalúa a cero, A * es equivalente al algoritmo de Dijkstra. A medida que la estimación heurística aumenta y se acerca a la distancia real, A * continúa encontrando rutas óptimas, pero corre más rápido (en virtud de examinar menos nodos). Cuando el valor de la heurística es exactamente la distancia real, A * examina la menor cantidad de nodos. (Sin embargo, generalmente no es práctico escribir una función heurística que siempre calcula la distancia real). A medida que aumenta el valor de la heurística, A * examina menos nodos pero ya no garantiza una ruta óptima. En muchas aplicaciones (como los videojuegos) esto es aceptable e incluso deseable, para mantener el algoritmo en funcionamiento rápidamente.
+
+
+![a](https://upload.wikimedia.org/wikipedia/commons/5/5d/Astar_progress_animation.gif)
+
 # Algoritmo genético
+
+En los años 1970, de la mano de John Henry Holland, surgió una de las líneas más prometedoras de la inteligencia artificial, la de los algoritmos genéticos, (AG). Son llamados así porque se inspiran en la evolución biológica y su base genético-molecular.
+
+Estos algoritmos hacen evolucionar una población de individuos sometiéndola a acciones aleatorias semejantes a las que actúan en la evolución biológica (mutaciones y recombinaciones genéticas), así como también a una selección de acuerdo con algún criterio, en función del cual se decide cuáles son los individuos más adaptados, que sobreviven, y cuáles los menos aptos, que son descartados.
+
+Los algoritmos genéticos se enmarcan dentro de los algoritmos evolutivos, que incluyen también las estrategias evolutivas, la programación evolutiva y la programación genética. 
+
+![](https://1.bp.blogspot.com/-ieZYt_yG0xc/Wb3AD5eAj_I/AAAAAAAAEns/VPb6Gsr_jocE0w1VZULGYQTnAWy8bkNAwCLcBGAs/s1600/jcell2.jpg)
