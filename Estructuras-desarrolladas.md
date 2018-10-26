@@ -21,6 +21,19 @@ Por otro lado un grafo mixto es aquel que se define con la capacidad de poder co
 * __Ponderación:__ corresponde a una función que a cada arista le asocia un valor (costo, peso, longitud, etc.), para aumentar la expresividad del modelo. Esto se usa mucho para problemas de optimización, como el del vendedor viajero o del camino más corto.
 * __Etiquetado:__ distinción que se hace a los vértices y/o aristas mediante una marca que los hace unívocamente distinguibles del resto.
 
+Por otra parte los arboles pueden ser _representados_ de dos formas distintas, ya sea como una matriz de adyacencia
+
+![MatrizAd](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Matriz_de_adyacencia.jpg/220px-Matriz_de_adyacencia.jpg)
+
+o como una lista de adyacencia.
+
+![ListaA](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Listas_de_adyacencia.jpg/220px-Listas_de_adyacencia.jpg)
 
 # Listas enlazadas 
 
+Las listas enlazadas son estructuras de datos semejantes a los arreglos salvo que el acceso a un elemento no se hace mediante un indice sino mediante un puntero. La asignación de memoria es hecha durante la ejecución. En una lista los elementos son contiguos en lo que concierne al enlazado. 
+En cambio, mientras que en un arreglo los elementos están contiguos en la memoria, en una lista los elementos están dispersos. El enlace entre los elementos se hace mediante un puntero. En realidad, en la memoria la representación es aleatoria en función del espacio asignado.
+El puntero siguiente del último elemento tiene que apuntar hacia NULL (el fin de la lista).Para acceder a un elemento, la lista es recorrida comenzando por el inicio, el puntero Siguiente permite el cambio hacia el próximo elemento.
+El desplazamiento se hace en una sola dirección, del primer al último elemento.
+
+![Lista Enlazada](https://4.bp.blogspot.com/-EDYnoM-EiUQ/WNk3TpX5D4I/AAAAAAAAFNo/m14erky0bpMIpj7cgq5AFdKC89QNDk43QCLcB/s1600/01%2BListasSimplementeEnlazadas.jpg)
