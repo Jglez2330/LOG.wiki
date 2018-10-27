@@ -31,6 +31,31 @@ Algoritmos Genéticos:
 
 **Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental**
 
+Primer bloque, este bloque cuenta con lo basico para tener un tablero funcional, con un tipo estimado de 20 hrs. 
+* Los soldados atienden las instrucciones para movilizarse.
+* Los soldados interacturan con el medio, buscando un camino por entre los obstaculos.
+* El jugador debe llegar hasta la gema, para obtenerla.
+* Crear obstaculos en los mapas.
+* Diseñar mapas funcionales.
+* Base de salida para los soldados.
+* Adaptar los tableros a los algoritmos. 
+
+Segundo bloque, concentrandose en el usuario, es decir en los soldados, con un tiempo estimado de 10 hrs.
+* Tener su propio comportamiento.
+* Ocupar su propio espacio.
+* Responder con el camino más corto hacia un destino.
+* Atacar a discreción.
+* Utilizar poderes que el usuario seleccionará.
+
+Tercer bloque, seguidamente dandole sus atributos y metodos a los enemigos, estimando 10 hrs.
+* Proteger la gema de forma estratégica.
+* Atacar de forma vertical y horizontal.
+* Tener una barra de estamina que muestra que se debilita con cada golpe.
+
+Cuarto bloque, concentrado en los algoritmos geneticos, para el cual se estima 7 hrs.
+* Crear parámetros de pregeneración.
+* Dar origen a una nueva cepa de ennemigos con mayor fuerza.
+
 **Descomposición de cada user story en tareas**
 * Los soldados atenderán las instrucciones para movilizarse.
 
