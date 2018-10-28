@@ -29,6 +29,9 @@ Algoritmos Genéticos:
 
 **Distribución de historias de usuario por criticalidad**
 
+file:///home/aykull/Pictures/Screenshot%20from%202018-10-28%2002-12-07.png
+
+
 **Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental**
 
 Primer bloque, este bloque cuenta con lo basico para tener un tablero funcional, con un tipo estimado de 20 hrs. 
