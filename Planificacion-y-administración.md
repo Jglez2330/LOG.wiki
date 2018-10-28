@@ -152,3 +152,22 @@ __Algoritmos Genéticos:__
 1. Por medio de los algoritmos geneticos encontrar la mejor generacion
 
 **Asignación de tareas a cada miembro del equipo**
+__Jglez2330__
+
+Se encarga de la base, el algoritmo de Pathfinding a*, y el grafo o arbol de expresion minima, asi mismo la logica del proyecto.
+
+__edmobe___
+
+Se encarga de implementar la interfaz y sus tareas
+
+__AngelCurls__
+
+Implementa dos de los algoritmos restantes
+
+__Fabricio__
+
+Implementa dos de los algoritmos restantes
+
+__Aykull__
+
+Se encarga de implementar la interfaz y sus tareas
