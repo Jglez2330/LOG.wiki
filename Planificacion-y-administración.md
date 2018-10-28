@@ -29,7 +29,7 @@ Algoritmos Genéticos:
 
 **Distribución de historias de usuario por criticalidad**
 
-file:///home/aykull/Pictures/Screenshot%20from%202018-10-28%2002-12-07.png
+![](https://raw.githubusercontent.com/Aykull/prueba/master/Screenshot%20from%202018-10-28%2002-12-07.png)
 
 
 **Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental**
