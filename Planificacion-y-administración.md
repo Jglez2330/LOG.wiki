@@ -30,7 +30,9 @@ Algoritmos Genéticos:
 **Distribución de historias de usuario por criticalidad**
 
 ![](https://raw.githubusercontent.com/Aykull/prueba/master/Screenshot%20from%202018-10-28%2002-12-07.png)
-
+_El azul es para la logica_
+_El verde es de los soldados_
+_El rojo es para los enemigos_
 
 **Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental**
 
